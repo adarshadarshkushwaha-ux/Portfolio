@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b0b0d">
+<title>Adarsh Kushwaha | Full-Stack Web Developer</title>
+<meta name="description" content="Portfolio of Adarsh Kushwaha, a full-stack web developer and software engineer who builds with MongoDB, Express, React and Node, and practises DSA in Java.">
+<link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="me.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="style.css">
+<script src="lenis.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div id="intro" class="overlay" role="dialog" aria-label="Intro" hidden>
+  <button class="pill skip" data-skip>Skip intro</button>
+  <p class="eyebrow">A portfolio in one season</p>
+  <h1 class="mega">Adarsh<br>Kushwaha</h1>
+  <p class="sub">MERN stack · DSA in Java and C++</p>
+  <button class="btn" data-play>&#9654; Play</button>
+</div>
+
+<div id="picker" class="overlay" role="dialog" aria-label="Choose a profile" hidden>
+  <h2 class="pick-title">Who's watching?</h2>
+  <div class="profiles">
+    <button data-profile="recruiter"><span class="av a1">R</span>Recruiter<small>Story and resume first</small></button>
+    <button data-profile="developer"><span class="av a2">&lt;/&gt;</span>Developer<small>Projects and stack first</small></button>
+    <button data-profile="creative"><span class="av a3">&#10022;</span>Creative<small>Journey first</small></button>
+  </div>
+  <p class="note">Same story for everyone. Only the order changes.</p>
+</div>
+
+<header class="nav">
+  <a href="#home" class="brand">AK<span>.</span></a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#story">Story</a><a href="#elsewhere">Elsewhere</a>
+  </nav>
+  <a class="pill" href="#contact">Let's build</a>
+</header>
+
+<main id="main">
+  <section id="home" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow rv">Now streaming</p>
+      <h1 class="mega" data-split>Adarsh<br>Kushwaha</h1>
+      <p class="meta rv">B.Tech CSE · NRI Group of Institutions, Bhopal · Batch of 2027</p>
+      <p class="lead rv">I build full-stack web apps with MongoDB, Express, React and Node, and I practise data structures and algorithms in Java and C++. I like simple, learner-friendly interfaces.</p>
+      <div class="row rv"><a class="btn" href="#projects">&#9654; See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+    </div>
+    <img class="me" src="me.webp" alt="Adarsh Kushwaha" width="760" height="916" fetchpriority="high">
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track"><div class="grp"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Java</span><span>DSA</span></div><div class="grp"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Java</span><span>DSA</span></div></div></div>
+
+  <section id="about" class="sec">
+    <p class="eyebrow rv">The pilot</p><h2 class="rv">About me</h2>
+    <p class="quote rv">I enjoy building simple, learner-friendly interfaces and explaining things in a way anyone can follow.</p>
+    <div class="about-text">
+      <p class="rv">I'm a B.Tech Computer Science student at NRI Group of Institutions, Bhopal (RGPV), graduating in 2027. I build full-stack web apps with the MERN stack, and I enjoy the whole journey: shaping the interface, designing the REST APIs behind it and storing the data in a database.</p>
+      <p class="rv">Alongside web development I practise data structures and algorithms in Java and C++: arrays, linked lists, stacks, queues, trees, heaps, graphs and hash tables, with sorting, searching, recursion, dynamic programming and greedy algorithms. It keeps my problem solving sharp and helps me write cleaner code. My coursework covers DSA, object-oriented programming in Java and database management with SQL.</p>
+      <p class="rv">I care about software that works for people in real conditions. GramHaazri, my attendance app for rural schools, works offline and syncs later because good connectivity is never guaranteed. I'm also building MiniLang, my own programming language with a compiler, an interpreter and a web IDE, as my major project.</p>
+      <p class="rv">I have a keen interest in education technology. I'm looking for an entry-level opportunity where I can contribute to a team, learn from the people around me and keep growing as a developer. I'm patient when I explain things, and I speak English and Hindi.</p>
+    </div>
+    <dl class="facts rv">
+      <div><dt>Studying</dt><dd>B.Tech CSE, NRI Group of Institutions, Bhopal (RGPV), expected 2027</dd></div>
+      <div><dt>Main stack</dt><dd>MongoDB, Express, React, Node.js</dd></div>
+      <div><dt>Problem solving</dt><dd>DSA in Java and C++</dd></div>
+      <div><dt>Languages</dt><dd>English, Hindi</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects" class="sec wide">
+    <p class="eyebrow rv">Originals</p><h2 class="rv">Projects</h2>
+    <p class="lead rv">Swipe or scroll sideways.</p>
+    <div class="rail" tabindex="0" aria-label="Projects">
+      <article class="card c1 rv"><span class="tag">Major project</span><h3>MiniLang IDE</h3><p>A programming language built from scratch: lexer, parser, semantic analyzer, intermediate code, optimizer, an interpreter and a bytecode VM, with a FastAPI backend and a React web IDE that has a Monaco editor, an AST viewer and a step debugger.</p><ul><li>React</li><li>Python</li><li>FastAPI</li><li>Monaco</li></ul><a class="btn sm" href="https://github.com/adarshadarshkushwaha-ux/MiniLang" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></article>
+      <article class="card c2 rv"><span class="tag">MERN</span><h3>TechSaarthi</h3><p>A full-stack web app with a React frontend and an Express and MongoDB backend.</p><ul><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul></article>
+      <article class="card c3 rv"><span class="tag">Web app</span><h3>Jashn Music</h3><p>A music web app for Indian weddings and parties, built so a DJ can find the right track fast.</p><ul><li>MongoDB</li><li>MySQL</li></ul></article>
+      <article class="card c4 rv"><span class="tag">Offline-first</span><h3>GramHaazri</h3><p>An attendance app for teachers in rural schools with low connectivity. It works offline and syncs when the network returns. One tap marks Present or Absent, with Hindi and English labels, monthly percentages and CSV export.</p><ul><li>JavaScript</li><li>REST APIs</li><li>SQL</li><li>PWA</li></ul></article>
+      <article class="card c5 rv"><span class="tag">Attendance</span><h3>EduTrack</h3><p>An attendance dashboard for rural schools. It tracks attendance rates, flags students at risk from recent absences and streaks, and drafts parent messages in one click.</p><ul><li>React</li><li>TypeScript</li><li>Vite</li></ul><a class="btn sm" href="https://github.com/adarshadarshkushwaha-ux/EduTrack" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></article>
+    </div>
+  </section>
+
+  <section id="journey" class="sec">
+    <p class="eyebrow rv">3 seasons</p><h2 class="rv">My journey</h2>
+    <div class="tabs rv" role="tablist"><button role="tab" aria-selected="true" data-s="s1">S01 Foundations</button><button role="tab" aria-selected="false" data-s="s2">S02 Building</button><button role="tab" aria-selected="false" data-s="s3">S03 Now</button></div>
+    <div class="season" id="s1"><h3>Foundations</h3><p>HTML, CSS and JavaScript for the web, and Java with DSA basics: arrays, strings, recursion, sorting, searching and HashMap.</p></div>
+    <div class="season" id="s2" hidden><h3>Building</h3><p>A web development internship at Codomax, a Software Engineer job simulation, and full-stack projects like GramHaazri, TechSaarthi and Jashn Music.</p></div>
+    <div class="season" id="s3" hidden><h3>Now</h3><p>Building MiniLang as my major project and going deeper into React and the MERN stack.</p></div>
+  </section>
+
+  
+
+  <section id="skills" class="sec">
+    <div class="skills-wrap">
+      <div>
+      <p class="eyebrow rv">Cast</p><h2 class="rv">Skills</h2>
+      <div class="sg rv"><h3>MERN stack</h3><div class="chips"><span>MongoDB</span><span>Express.js</span><span>React</span><span>Node.js</span></div></div>
+      <div class="sg rv"><h3>Frontend</h3><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>Responsive design</span><span>Mobile-first</span><span>Offline-first apps</span></div></div>
+      <div class="sg rv"><h3>Backend and data</h3><div class="chips"><span>REST APIs</span><span>SQL</span><span>MongoDB</span></div></div>
+      <div class="sg rv"><h3>DSA</h3><div class="chips"><span>Java</span><span>C++</span><span>Arrays</span><span>Linked lists</span><span>Stacks and queues</span><span>Trees</span><span>Heaps</span><span>Graphs</span><span>Hash tables</span><span>Sorting and searching</span><span>Recursion</span><span>Dynamic programming</span><span>Greedy algorithms</span></div></div>
+      <div class="sg rv"><h3>Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+      </div>
+      <img class="me me2" src="me2.webp" alt="Adarsh Kushwaha" width="760" height="916" loading="lazy">
+    </div>
+  </section>
+
+  <section id="story" class="sec">
+    <p class="eyebrow rv">The screenplay</p><h2 class="rv">The full story</h2>
+    <div class="panel rv">
+      <p><b>Education</b><br>B.Tech in Computer Science, NRI Group of Institutions, Bhopal (RGPV). Expected 2027. Coursework: Data Structures and Algorithms, Object-Oriented Programming in Java, Database Management Systems.</p>
+      <p><b>Strengths</b><br>Clear communication, teamwork, willingness to learn, and patience when explaining things simply.</p>
+    </div>
+  </section>
+
+  <section id="experience" class="sec">
+    <p class="eyebrow rv">Behind the scenes</p><h2 class="rv">Experience &amp; certificates</h2>
+    <div class="xp">
+      <article class="xc rv"><i class="num" aria-hidden="true">01</i><span class="tag">Internship</span><h3>Web Development Internship</h3><p>Codomax</p><p class="cert">Internship certificate</p></article>
+      <article class="xc rv"><i class="num" aria-hidden="true">02</i><span class="tag">Job simulation</span><h3>Software Engineer Job Simulation</h3><p>Education Advisory Board</p><p class="cert">Certificate of completion</p></article>
+      <article class="xc rv"><i class="num" aria-hidden="true">03</i><span class="tag">Course</span><h3>Prompt Engineering Essentials</h3><p>FreeAcademy.ai</p><p class="cert">Completed October 2026 · <a href="https://freeacademy.ai/verify/FA-2026-MPE-OH4HHQ" target="_blank" rel="noopener noreferrer">Verify credential &#8599;</a></p></article>
+    </div>
+    <a class="btn ghost rv" href="https://www.linkedin.com/in/adarshkushwaha-9653b32a5/details/certifications/" target="_blank" rel="noopener noreferrer">See all certificates on LinkedIn &#8599;</a>
+  </section>
+
+  <section id="elsewhere" class="sec">
+    <p class="eyebrow rv">Find me online</p><h2 class="rv">Elsewhere</h2>
+    <div class="links">
+      <a class="lk rv" href="https://github.com/adarshadarshkushwaha-ux" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><b>GitHub</b><span>adarshadarshkushwaha-ux</span><i aria-hidden="true">&#8599;</i></a>
+      <a class="lk rv" href="https://www.linkedin.com/in/adarshkushwaha-9653b32a5/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><b>LinkedIn</b><span>Adarsh Kushwaha</span><i aria-hidden="true">&#8599;</i></a>
+      <a class="lk rv" href="https://leetcode.com/u/Adarshkushwaha007/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" class="st"><path d="M15 4.5 6 12l9 7.5"/><path d="M12.5 19.5H21"/></svg><b>LeetCode</b><span>Adarshkushwaha007</span><i aria-hidden="true">&#8599;</i></a>
+    </div>
+  </section>
+
+  <section id="contact" class="sec">
+    <p class="eyebrow rv">Say hello</p><h2 class="rv">Contact</h2>
+    <p class="lead rv">I'm looking for an entry-level role where I can contribute to a team and keep growing. Write to me.</p>
+    <a class="mail rv" href="mailto:adarshadarshkushwaha@gmail.com">adarshadarshkushwaha@gmail.com</a>
+    <div class="row rv"><a class="btn" href="mailto:adarshadarshkushwaha@gmail.com">Send an email</a><button class="btn ghost" type="button" data-copy="adarshadarshkushwaha@gmail.com">Copy email</button></div>
+  </section>
+
+  <section id="end" class="sec end">
+    <p class="eyebrow rv">The next episode</p>
+    <h2 class="mega rv" data-split>To be<br>continued…</h2>
+  </section>
+</main>
+<footer class="foot">&copy; <span id="yr">2026</span> Adarsh Kushwaha</footer>
+</body>
+</html>
